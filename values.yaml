@@ -9,7 +9,7 @@ image:
     - name: ghcr-secret
   pullPolicy: IfNotPresent
   repository: ghcr.io/fitnest-code/identity-backend
-  tag: production-9fbc4ca
+  tag: production-8b96b00
 networkPolicy:
   enabled: true
   extraIngressRules: []
@@ -34,5 +34,4 @@ keyVault:
   name: kv-fitnest-prod-app
   tenantId: 47e0c278-4435-4f2d-b6af-a07e7170c640
   identityClientId: 996b1825-8209-4d9c-8d98-571436fb8064
-
 podAnnotations: {}
