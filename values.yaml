@@ -9,7 +9,7 @@ image:
     - name: ghcr-secret
   pullPolicy: IfNotPresent
   repository: ghcr.io/fitnest-code/identity-backend
-  tag: development-6af3ea5
+  tag: development-d1686ff
 networkPolicy:
   enabled: true
   extraIngressRules: []
